@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kenali Danelo Logistic dan siapkan kebutuhan angkutan darat, distribusi, atau pengiriman proyek Anda.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#17132b">
+  <title>Danelo Logistic — Solusi Logistik untuk Bisnis</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v11H7m7 0h3m3 0h2v-5l-3-4h-5M14 12h8M2 17h2"/><circle cx="5.5" cy="17.5" r="1.5"/><circle cx="18.5" cy="17.5" r="1.5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8.5 4.8v8.4L12 21l-8.5-4.8V7.8L12 3Z M3.5 7.8l8.5 5 8.5-5M12 13v8M8 5.3l8.6 5"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H17a3.5 3.5 0 0 1 0 7H7a2.5 2.5 0 0 0 0 5h4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 10-7.5 10s-7.5-5-7.5-10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.75"/><path d="m15 15 4.5 4.5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#beranda" aria-label="Danelo Logistic, Beranda"><img src="assets/logo-danelo.png" alt="Danelo Logistic" width="288" height="74"></a>
+      <button class="menu-button" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="icon menu-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon menu-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="#beranda" aria-current="location">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#lacak">Lacak Kiriman</a>
+        <a class="button button-dark header-cta" href="#penawaran">Minta Penawaran</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <picture class="hero-media">
+        <source media="(max-width: 680px)" srcset="assets/hero-mobile.webp">
+        <img src="assets/hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      </picture>
+      <div class="wrap hero-inner">
+        <p class="eyebrow hero-kicker">Logistik untuk bisnis</p>
+        <h1 id="hero-title">Kiriman Anda. <br><span>Prioritas Kami.</span></h1>
+        <p class="hero-copy">Rencanakan angkutan darat, distribusi, dan kebutuhan kargo proyek bersama Danelo Logistic.</p>
+        <div class="hero-actions">
+          <a class="button button-accent" href="#layanan">Jelajahi Layanan</a>
+          <a class="button button-light-outline" href="#lacak"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Lacak Kiriman</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap tracking-position" id="lacak" aria-labelledby="tracking-title">
+      <div class="tracking-panel">
+        <div class="tracking-intro">
+          <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span>
+          <div>
+            <h2 id="tracking-title">Lacak Pengiriman</h2>
+            <p>Simulasi pelacakan dengan nomor resi demo.</p>
+          </div>
+        </div>
+        <form class="tracking-form" id="tracking-form">
+          <div class="tracking-controls">
+            <label class="sr-only" for="tracking-number">Nomor resi</label>
+            <input id="tracking-number" name="resi" type="text" placeholder="Masukkan nomor resi" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="tracking-hint" required>
+            <button class="button button-dark" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Lacak</button>
+          </div>
+          <p class="tracking-hint" id="tracking-hint">Coba resi demo <button type="button" class="text-button" id="demo-number" disabled>DNL-DEMO-001</button></p>
+        </form>
+        <div class="tracking-result" id="tracking-result" tabindex="-1" hidden>
+          <h3 id="tracking-result-title"></h3>
+          <p id="tracking-result-message"></p>
+          <ol class="progress-list" id="tracking-steps" hidden>
+            <li><span>✓</span> Kiriman diterima</li>
+            <li><span>✓</span> Diproses di titik asal</li>
+            <li aria-current="step"><span aria-hidden="true">•</span> Dalam perjalanan</li>
+            <li><span aria-hidden="true">○</span> Tiba di tujuan</li>
+          </ol>
+        </div>
+        <noscript><p class="no-script">Aktifkan JavaScript untuk mencoba simulasi pelacakan.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section services wrap" id="layanan" aria-labelledby="services-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Layanan logistik</p>
+          <h2 id="services-title">Solusi untuk <br>setiap muatan.</h2>
+        </div>
+        <p>Pilih kebutuhan pengiriman Anda. Siapkan detail rute, jadwal, dan muatan untuk menyusun penawaran.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <img class="service-photo" src="assets/angkutan-darat.webp" alt="Ilustrasi truk boks di kawasan industri" width="620" height="506" loading="lazy">
+          <div class="service-body">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></span>
+            <h3>Angkutan Darat</h3>
+            <p>Rencanakan pengiriman antarlokasi sesuai rute, jenis barang, dan kebutuhan kendaraan.</p>
+            <details>
+              <summary>Detail layanan <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <p>Siapkan titik jemput dan tujuan, berat dan dimensi barang, serta akses kendaraan di kedua lokasi.</p>
+              <a class="text-link" href="#penawaran" data-service="Angkutan Darat">Siapkan permintaan</a>
+            </details>
+          </div>
+        </article>
+        <article class="service-card">
+          <img class="service-photo" src="assets/distribusi.webp" alt="Ilustrasi gudang distribusi dan palet barang" width="620" height="506" loading="lazy">
+          <div class="service-body">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
+            <h3>Distribusi Barang</h3>
+            <p>Siapkan pengiriman rutin atau ke beberapa titik, dari gudang hingga lokasi penerima.</p>
+            <details>
+              <summary>Detail layanan <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <p>Cantumkan jumlah titik kirim, frekuensi, volume per lokasi, dan jam penerimaan barang.</p>
+              <a class="text-link" href="#penawaran" data-service="Distribusi Barang">Siapkan permintaan</a>
+            </details>
+          </div>
+        </article>
+        <article class="service-card">
+          <img class="service-photo" src="assets/kargo-proyek.webp" alt="Ilustrasi truk kontainer di area logistik pelabuhan" width="620" height="506" loading="lazy">
+          <div class="service-body">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span>
+            <h3>Kargo Proyek</h3>
+            <p>Susun kebutuhan pengiriman material atau peralatan sesuai jadwal dan kondisi lokasi proyek.</p>
+            <details>
+              <summary>Detail layanan <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <p>Jelaskan ukuran muatan, tenggat tiba, akses lokasi, dan kebutuhan alat untuk muat atau bongkar.</p>
+              <a class="text-link" href="#penawaran" data-service="Kargo Proyek">Siapkan permintaan</a>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="tentang" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-copy">
+          <p class="eyebrow">Tentang Danelo</p>
+          <h2 id="about-title">Logistik dimulai <br>dari rencana <em>yang jelas.</em></h2>
+          <p>Setiap kiriman punya kebutuhan berbeda. Mulai dengan menentukan titik penjemputan, memahami karakter muatan, dan menyepakati jadwal penerimaan.</p>
+          <a class="button button-accent" href="#penawaran">Rencanakan Pengiriman</a>
+        </div>
+        <div class="route-card">
+          <h3>Persiapan pengiriman</h3>
+          <ol class="route-list">
+            <li><span class="route-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h4>Titik penjemputan</h4><p>Alamat asal dan waktu barang siap diambil.</p></div></li>
+            <li><span class="route-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span><div><h4>Detail muatan</h4><p>Jenis, jumlah, dimensi, dan berat barang.</p></div></li>
+            <li><span class="route-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><div><h4>Lokasi tujuan</h4><p>Alamat dan jadwal penerimaan yang diharapkan.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section quote" id="penawaran" aria-labelledby="quote-title">
+      <div class="quote-intro">
+        <p class="eyebrow">Permintaan penawaran</p>
+        <h2 id="quote-title">Siapkan rencana <br>pengiriman Anda.</h2>
+        <p>Isi rute dan detail barang untuk membuat draf permintaan penawaran. Anda bisa menyimpan draf sebagai berkas teks atau menyalinnya untuk dibagikan.</p>
+        <div class="help">
+          <h3>Pertanyaan umum</h3>
+          <details><summary>Apakah draf langsung dikirim? <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary><p>Draf dibuat di perangkat Anda dan tidak dikirim melalui situs ini.</p></details>
+          <details><summary>Bagaimana cara mengetahui biaya? <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary><p>Biaya bergantung pada rute, jenis dan ukuran muatan, jadwal, serta kebutuhan penanganan. Cantumkan semua informasi tersebut dalam permintaan Anda.</p></details>
+        </div>
+      </div>
+      <form class="quote-form" id="quote-form">
+        <h3>Detail pengiriman</h3>
+        <label for="service">Jenis layanan</label>
+        <span class="select-wrap"><select id="service" name="service" required>
+          <option value="">Pilih jenis layanan</option>
+          <option>Angkutan Darat</option>
+          <option>Distribusi Barang</option>
+          <option>Kargo Proyek</option>
+        </select><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></span>
+        <div class="form-row">
+          <div><label for="origin">Kota asal</label><input id="origin" name="origin" placeholder="Contoh Jakarta" type="text" maxlength="100" required></div>
+          <div><label for="destination">Kota tujuan</label><input id="destination" name="destination" placeholder="Contoh Surabaya" type="text" maxlength="100" required></div>
+        </div>
+        <label for="cargo">Detail muatan</label>
+        <textarea id="cargo" name="cargo" rows="3" maxlength="1200" placeholder="Jenis, jumlah, berat, ukuran, dan jadwal kirim" required></textarea>
+        <button class="button button-dark" type="submit" disabled>Buat Draf Penawaran</button>
+        <div class="quote-result" id="quote-result" hidden>
+          <label for="quote-text">Draf permintaan penawaran</label>
+          <textarea id="quote-text" rows="7" readonly></textarea>
+          <div class="result-actions">
+            <button class="button button-dark-outline" id="copy-quote" type="button">Salin Draf</button>
+            <button class="button button-dark-outline" id="download-quote" type="button">Unduh Draf</button>
+          </div>
+          <p id="quote-status" role="status"></p>
+        </div>
+        <noscript><p>Aktifkan JavaScript untuk membuat draf penawaran.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <a class="brand" href="#beranda" aria-label="Danelo Logistic, kembali ke beranda"><img src="assets/logo-danelo.png" alt="Danelo Logistic" width="288" height="74" loading="lazy"></a>
+      <nav aria-label="Navigasi footer"><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a href="#lacak">Lacak Kiriman</a><a href="#penawaran">Penawaran</a></nav>
+    </div>
+    <div class="wrap footer-bottom"><p>© Danelo Logistic</p><p>Pratinjau situs · Foto ilustrasi</p></div>
+  </footer>
+</body>
+</html>
